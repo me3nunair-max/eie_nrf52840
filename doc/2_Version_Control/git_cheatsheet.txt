@@ -1,0 +1,12 @@
+git commit      # Record changes in the repository
+git branch      # List, create, or delete branches
+git checkout    # Switch branches or restore files
+git pull        # Fetch and merge changes from remote
+git push        # Upload local changes to remote
+git merge       # Join two or more branches
+git rebase      # Move or combine commits
+git fetch       # Download objects and refs from remote
+git add       # Add changes to the staging area
+git status    # Check the status of your repo
+git log       # Show commit history
+git diff      # Show changes not yet staged or committed
